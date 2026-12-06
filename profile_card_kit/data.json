@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:25:01.215367+00:00",
+ "updated": "2026-12-06T07:25:25.175976+00:00",
  "login": "Neversplit2",
  "api_status": "live",
  "stats": {
@@ -9,45 +9,8 @@
   "followers": 1
  },
  "total": 676,
- "calendar_start": "2025-12-07",
+ "calendar_start": "2025-12-14",
  "weeks": [
-  [
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-07"
-   },
-   {
-    "count": 2,
-    "color": "#9be9a8",
-    "date": "2025-12-08"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-09"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-10"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-11"
-   },
-   {
-    "count": 1,
-    "color": "#9be9a8",
-    "date": "2025-12-12"
-   },
-   {
-    "count": 1,
-    "color": "#9be9a8",
-    "date": "2025-12-13"
-   }
-  ],
   [
    {
     "count": 1,
@@ -1933,6 +1896,13 @@
     "count": 0,
     "color": "#ebedf0",
     "date": "2026-12-05"
+   }
+  ],
+  [
+   {
+    "count": 0,
+    "color": "#ebedf0",
+    "date": "2026-12-06"
    }
   ]
  ],
