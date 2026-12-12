@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:49:35.011433+00:00",
+ "updated": "2026-12-12T22:01:50.311463+00:00",
  "login": "Neversplit2",
  "api_status": "live",
  "stats": {
@@ -9,45 +9,8 @@
   "followers": 1
  },
  "total": 685,
- "calendar_start": "2025-12-14",
+ "calendar_start": "2025-12-21",
  "weeks": [
-  [
-   {
-    "count": 1,
-    "color": "#9be9a8",
-    "date": "2025-12-14"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-15"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-16"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-17"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-18"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-19"
-   },
-   {
-    "count": 0,
-    "color": "#ebedf0",
-    "date": "2025-12-20"
-   }
-  ],
   [
    {
     "count": 1,
@@ -1934,6 +1897,13 @@
     "color": "#ebedf0",
     "date": "2026-12-12"
    }
+  ],
+  [
+   {
+    "count": 0,
+    "color": "#ebedf0",
+    "date": "2026-12-13"
+   }
   ]
  ],
  "languages": [
@@ -1994,27 +1964,27 @@
   {
    "msg": "chore: add additional links and badges to README profile card",
    "repo": "Neversplit2",
-   "when": "43d ago"
+   "when": "44d ago"
   },
   {
    "msg": "chore: update profile card image source to latest version",
    "repo": "Neversplit2",
-   "when": "43d ago"
+   "when": "44d ago"
   },
   {
    "msg": "chore: update profile card link and image source",
    "repo": "Neversplit2",
-   "when": "43d ago"
+   "when": "44d ago"
   },
   {
    "msg": "fix: correct ko-fi username format in FUNDING.yml",
    "repo": "LASCA",
-   "when": "47d ago"
+   "when": "48d ago"
   },
   {
    "msg": "feat: update FUNDING.yml to specify ko-fi username",
    "repo": "LASCA",
-   "when": "47d ago"
+   "when": "48d ago"
   }
  ]
 }
